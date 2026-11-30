@@ -14,7 +14,7 @@ Ce chapitre couvre les notions liées aux objectifs suivants de Terraform Associ
 
 ---
 
-## 2.1 Comprendre le workflow Terraform
+## 2.1 Comprendre en détail le workflow Terraform
 
 Le workflow fondamental de Terraform repose sur trois grandes étapes :
 
