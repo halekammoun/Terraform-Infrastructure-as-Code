@@ -165,7 +165,7 @@ resource "aws_instance" "web" {
 Cet extrait déclare une ressource EC2 gérée par le provider AWS.
 
 
-### 2.4 Le workflow Terraform
+### 2.4 Introduction du workflow Terraform
 
 Le workflow de base comprend plusieurs commandes.
 
