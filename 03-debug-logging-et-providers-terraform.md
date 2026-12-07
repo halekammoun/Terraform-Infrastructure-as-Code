@@ -1,10 +1,11 @@
-# 04 — Providers, versions et journalisation Terraform
+# 03 — Providers, versions et journalisation Terraform
 
 ## Objectifs de certification
 
-Objectifs **2a–2c** (installation, versionnement et utilisation des providers, configuration de plusieurs providers) et **7c** (journalisation détaillée) de Terraform Associate 004.
+- **2a–2c** (installation, versionnement et utilisation des providers, configuration de plusieurs providers)
+- **7c** (journalisation détaillée) de Terraform Associate 004.
 
-## 4.1 Rôle d'un provider
+## 4.1 Rappel du Rôle d'un provider
 
 Un provider est un plugin qui permet à Terraform d'interagir avec une plateforme ou une API. Il expose des ressources et des sources de données utilisables dans les configurations.
 
