@@ -5,21 +5,7 @@
 - **4c–4d** (variables, outputs et types complexes).  
 - **5** (modules) de Terraform Associate 004.  
 
-
-À la fin de ce chapitre, vous devez être capable de :
-
-- Déclarer et utiliser des variables d'entrée.
-- Reconnaître les types primitifs et complexes.
-- Fournir des valeurs aux variables de différentes manières.
-- Exposer des valeurs avec les outputs.
-- Comprendre la portée des variables et des outputs.
-- Distinguer le module racine des modules enfants.
-- Faire communiquer plusieurs modules à l'aide des variables et des outputs.
-- Comprendre comment réutiliser des modules locaux ou publiés dans le Terraform Registry.
-
----
-
-# 3.1 — Variables d'entrée
+## 3.1 — Variables d'entrée
 
 ## Pourquoi utiliser des variables ?
 
