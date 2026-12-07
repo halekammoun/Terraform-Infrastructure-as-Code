@@ -42,8 +42,8 @@ Ce guide suppose des connaissances de base en :
 # 📖 Sommaire
 - [Chapitre 01: Introduction à l'Infrastructure as Code et premier déploiement](01-introduction-et-premier-deploiement.md) `Séance 1`
 - [Chapitre 02: Workflow Terraform et gestion des ressources](02-automatisation-et-gestion-avancee-des-ressources.md) `Séance 2` >> **mock exam 1**
-- [Chapitre 03: Debug, logging et providers Terraform](04-debug-logging-et-providers-terraform.md) `Séance 4` 
-- [Chapitre 04: Variables et modules Terraform](03-variables-et-modules-terraform.md) `Séance 3` >> **mock exam 2**
+- [Chapitre 03: Debug, logging et providers Terraform](04-debug-logging-et-providers-terraform.md) `Séance 3` 
+- [Chapitre 04: Variables et modules Terraform](03-variables-et-modules-terraform.md) `Séance 4` >> **mock exam 2**
 - [Chapitre 05: HCP Terraform et langage Terraform](05-hcp-terraform-et-langage-terraform.md) `Séance 5`
 - [Chapitre 06: Gestion avancée des infrastructures](06-gestion-avancee-des-infrastructures.md) `Séance 6` >> **mock exam 3**
 - Examen TP `Séance 7`
