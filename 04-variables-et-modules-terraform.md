@@ -1,4 +1,4 @@
-# 03 — Variables, outputs et modules Terraform
+# 04 — Variables, outputs et modules Terraform
 
 ## Objectifs de certification
 
