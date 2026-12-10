@@ -708,14 +708,14 @@ provider "aws" {
 module "vpccreation" {
   source     = "./modules/vpc"
   cidr_block = "10.0.0.0/16"
-  vpc_name   = "zaynouba"
+  vpc_name   = "vpc1"
 }
 
 module "subnetcreation" {
   source = "./modules/subnet"
 
   cidr = "10.0.1.0/24"
-  name = "halloula"
+  name = "subnet1"
 
   vpc_id = module.vpccreation.vpc_id
 }
@@ -727,7 +727,7 @@ module "subnetcreation" {
 module "vpccreation" {
   source     = "./modules/vpc"
   cidr_block = "10.0.0.0/16"
-  vpc_name   = "zaynouba"
+  vpc_name   = "vpc1"
 }
 ```
 
@@ -745,7 +745,7 @@ module "subnetcreation" {
   source = "./modules/subnet"
 
   cidr = "10.0.1.0/24"
-  name = "halloula"
+  name = "subnet1"
 
   vpc_id = module.vpccreation.vpc_id
 }
@@ -864,7 +864,7 @@ module "subnetcreation" {
   source = "./modules/subnet"
 
   cidr   = "10.0.1.0/24"
-  name   = "halloula"
+  name   = "subnet1"
   vpc_id = module.vpccreation.vpc_id
 }
 ```
